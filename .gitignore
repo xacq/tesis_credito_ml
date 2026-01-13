@@ -21,7 +21,6 @@ local_settings.py
 /media/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -32,8 +31,6 @@ local_settings.py
 Thumbs.db
 
 # Environment variables
-.env
-.env.local
 
 # Jupyter Notebook
 .ipynb_checkpoints
@@ -42,3 +39,9 @@ Thumbs.db
 # *.csv
 # *.xlsx
 # /data/
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
+node_modules
